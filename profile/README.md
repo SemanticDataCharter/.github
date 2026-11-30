@@ -79,7 +79,7 @@ Each tool reads a published model's package and writes the dataset description a
 
 ### Modeling Tools
 
-- **[SDCBench](https://github.com/SemanticDataCharter/SDCBench)** v4.0.0-beta.4 - A desktop bench for domain experts: diagram a data model by reusing published SDCStudio components.
+- **SDCBench** is now the [Bench](https://axius-sdc.com/docs/user-guides/bench.html), a page in SDCStudio: domain experts sketch a data model from published components and hand it to their modeler. The desktop application is retired.
 - **[Form2SDCTemplate](https://github.com/SemanticDataCharter/Form2SDCTemplate)** v4.6.0 - Convert PDF, DOCX, and image forms into SDC templates using Gemini AI. Available as a [Python package](https://pypi.org/project/form2sdc/), [Google Colab notebook](https://colab.research.google.com/github/SemanticDataCharter/Form2SDCTemplate/blob/main/notebooks/form_to_template.ipynb), or LLM instruction file. **Not for regulated data:** the notebook and Python path send the form to Google's Gemini API.
 - **[XMI2SDC](https://github.com/SemanticDataCharter/XMI2SDC)** v4.1.1 - From UML models (Sparx EA, MagicDraw) exported as XMI to SDC models ([PyPI](https://pypi.org/project/xmi2sdc/))
 
