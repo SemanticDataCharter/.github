@@ -60,7 +60,7 @@ SDC combines:
 ### Core Repositories
 
 - **[SDCRM](https://github.com/SemanticDataCharter/SDCRM)** v4.1.0 - Reference model, schemas, and specification ([releases](https://github.com/SemanticDataCharter/SDCRM/releases))
-- **[sdcreader](https://github.com/SemanticDataCharter/sdcreader)** v4.2.0 - Reads a published SDC data model package for projection into other standardized formats; the shared reader the projection tools below are built on, and since 4.1.0 an MCP server (find, describe and walk a published model, read-only, no account; in the MCP registry) ([PyPI](https://pypi.org/project/sdcreader/))
+- **[sdcreader](https://github.com/SemanticDataCharter/sdcreader)** v4.5.0 - Reads a published SDC data model package for projection into other standardized formats; the shared reader the projection tools below are built on, and since 4.1.0 an MCP server (find, describe and walk a published model, read-only, no account; in the MCP registry) ([PyPI](https://pypi.org/project/sdcreader/))
 
 ### Validation, Governance & Settlement
 
@@ -72,29 +72,28 @@ SDC combines:
 
 Each tool reads a published model's package and writes the dataset description a catalog standard asks for, checked with that standard body's own validator. Since 4.1.0 each is also an MCP server in the registry (`<name> mcp`), one tool that writes the description, on the scaffold `sdcreader.mcp`.
 
-- **[sdc_dcat3_us](https://github.com/SemanticDataCharter/sdc_dcat3_us)** v4.1.0 ([PyPI `sdcdcatus`](https://pypi.org/project/sdcdcatus/), MCP server) - DCAT-US 3.0, the US federal data catalog standard: a `data.json` Catalog with the model's schema as the data dictionary (`describedBy`), checked with GSA's JSON Schema and Data.gov's validator. Sample: the seven FAIR Data Demo models.
-- **[sdc_dcat3_ap](https://github.com/SemanticDataCharter/sdc_dcat3_ap)** v4.1.0 ([PyPI `sdcdcatap`](https://pypi.org/project/sdcdcatap/), MCP server) - DCAT-AP 3.0.1, for European data portals, checked with SEMIC's SHACL shapes and the Interoperability Test Bed.
-- **[sdc_healthdcat_ap](https://github.com/SemanticDataCharter/sdc_healthdcat_ap)** v4.1.0 ([PyPI `sdchealthdcatap`](https://pypi.org/project/sdchealthdcatap/), MCP server) - HealthDCAT-AP, for the secondary use of health data under the European Health Data Space.
-- **[sdc_cdif](https://github.com/SemanticDataCharter/sdc_cdif)** v4.1.0 ([PyPI `sdccdif`](https://pypi.org/project/sdccdif/), MCP server) - CODATA's Cross-Domain Interoperability Framework: Core, Discovery, Data Description for every variable, Codelists, and the sixteen exceptional values as a sentinel value domain, checked with CDIF's own validators.
+- **[sdc_dcat3_us](https://github.com/SemanticDataCharter/sdc_dcat3_us)** v4.1.1 ([PyPI `sdcdcatus`](https://pypi.org/project/sdcdcatus/), MCP server) - DCAT-US 3.0, the US federal data catalog standard: a `data.json` Catalog with the model's schema as the data dictionary (`describedBy`), checked with GSA's JSON Schema and Data.gov's validator. Sample: the seven FAIR Data Demo models.
+- **[sdc_dcat3_ap](https://github.com/SemanticDataCharter/sdc_dcat3_ap)** v4.1.1 ([PyPI `sdcdcatap`](https://pypi.org/project/sdcdcatap/), MCP server) - DCAT-AP 3.0.1, for European data portals, checked with SEMIC's SHACL shapes and the Interoperability Test Bed.
+- **[sdc_healthdcat_ap](https://github.com/SemanticDataCharter/sdc_healthdcat_ap)** v4.1.1 ([PyPI `sdchealthdcatap`](https://pypi.org/project/sdchealthdcatap/), MCP server) - HealthDCAT-AP, for the secondary use of health data under the European Health Data Space.
+- **[sdc_cdif](https://github.com/SemanticDataCharter/sdc_cdif)** v4.1.1 ([PyPI `sdccdif`](https://pypi.org/project/sdccdif/), MCP server) - CODATA's Cross-Domain Interoperability Framework: Core, Discovery, Data Description for every variable, Codelists, and the sixteen exceptional values as a sentinel value domain, checked with CDIF's own validators.
 
 ### Modeling Tools
 
 - **SDCBench** is now the [Bench](https://axius-sdc.com/docs/user-guides/bench.html), a page in SDCStudio: domain experts sketch a data model from published components and hand it to their modeler. The desktop application is retired.
 - **[sdcmodeler](https://github.com/Axius-SDC/sdcmodeler)** - The modeler's client for SDCStudio: your AI assistant searches the catalog, shows you the cost, and builds a data model from published components. A CLI and an MCP server ([PyPI](https://pypi.org/project/sdcmodeler/))
-- **[XMI2SDC](https://github.com/SemanticDataCharter/XMI2SDC)** v4.1.1 - From UML models (Sparx EA, MagicDraw) exported as XMI to SDC models ([PyPI](https://pypi.org/project/xmi2sdc/))
+- **[XMI2SDC](https://github.com/SemanticDataCharter/XMI2SDC)** v4.2.0 - From UML models (Sparx EA, MagicDraw) exported as XMI to SDC models ([PyPI](https://pypi.org/project/xmi2sdc/))
 
 ### Agents
 
-- **[SDC_Agents](https://github.com/SemanticDataCharter/SDC_Agents)** v4.4.1 - Purpose-scoped agent toolsets that turn the systems you already run into SDC4-compliant Governed Data Records ([PyPI](https://pypi.org/project/sdc-agents/)); also in Google's ADK community toolsets
-- **[SDC_AgentsSMB](https://github.com/SemanticDataCharter/SDC_AgentsSMB)** v4.0.1 - SDC Agents for personal and small-business environments
+- **[SDC_Agents](https://github.com/SemanticDataCharter/SDC_Agents)** v4.11.0 - Purpose-scoped toolsets, each its own MCP server, that read the data you already have, suggest published components that match it, and build SDC4 data models in SDCStudio, published or as drafts ([PyPI](https://pypi.org/project/sdc-agents/))
 
 ### Clone-and-Run Demonstrations
 
 Each runs on your own machine from a clone, with no account and nothing hosted.
 
-- **[HalvorsenDemo](https://github.com/SemanticDataCharter/HalvorsenDemo)** v4.1.10 - A fictitious supplier and two retailers exchange seven OASIS UBL 2.3 business documents as Governed Data Records, order to payment in eleven beats, every deduction settled once with a Settlement Receipt that verifies offline. ([page](https://axius-sdc.com/products/halvorsen.html))
-- **[FAIR_Data_Demo](https://github.com/SemanticDataCharter/FAIR_Data_Demo)** v4.2.1 - NHANES, BRFSS and CMS DE-SynPUF on one published component library: seven models, 84,352 records, twenty components the studies share. ([page](https://axius-sdc.com/products/fair-data-demo.html))
-- **[CordovaOS](https://github.com/Axius-SDC/CordovaOS)** v4.4.2 (in the Axius-SDC organization) - A synthetic nation of ten government institutions on one reference model, with zero lines of integration code. ([page](https://axius-sdc.com/products/cordovaos.html))
+- **[HalvorsenDemo](https://github.com/SemanticDataCharter/HalvorsenDemo)** v4.6.1 - A fictitious supplier and two retailers exchange seven OASIS UBL 2.3 business documents as Governed Data Records, order to payment in eleven beats, every deduction settled once with a Settlement Receipt that verifies offline. ([page](https://axius-sdc.com/products/halvorsen.html))
+- **[FAIR_Data_Demo](https://github.com/SemanticDataCharter/FAIR_Data_Demo)** v4.6.2 - NHANES, BRFSS and CMS DE-SynPUF on one published component library: seven models, 84,352 records, twenty components the studies share. ([page](https://axius-sdc.com/products/fair-data-demo.html))
+- **[CordovaOS](https://github.com/Axius-SDC/CordovaOS)** v4.6.3 (in the Axius-SDC organization) - A synthetic nation of ten government institutions on one reference model, with zero lines of integration code. ([page](https://axius-sdc.com/products/cordovaos.html))
 
 ### Upstream Contributions
 
