@@ -87,7 +87,6 @@ Each tool reads a published model's package and writes the dataset description a
 
 - **[SDC_Agents](https://github.com/SemanticDataCharter/SDC_Agents)** v4.4.1 - Purpose-scoped agent toolsets that turn the systems you already run into SDC4-compliant Governed Data Records ([PyPI](https://pypi.org/project/sdc-agents/)); also in Google's ADK community toolsets
 - **[SDC_AgentsSMB](https://github.com/SemanticDataCharter/SDC_AgentsSMB)** v4.0.1 - SDC Agents for personal and small-business environments
-- **[SDC_Agents_Demo](https://github.com/SemanticDataCharter/SDC_Agents_Demo)** - A small worked example of SDC Agents
 
 ### Clone-and-Run Demonstrations
 
